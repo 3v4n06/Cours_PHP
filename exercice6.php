@@ -1,5 +1,6 @@
 <?php
-    function calculateArea($longueur, $largeur) {
+    function calculateArea(float $longueur, float $largeur):float
+    {
         return $longueur * $largeur;
     }
 ?>
